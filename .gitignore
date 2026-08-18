@@ -1,0 +1,26 @@
+# Build and Output Directories
+bin/
+obj/
+out/
+
+# IDE and Editor Files
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Operating System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+[Dd]esktop.ini
+.DS_Store
+
+# Publish Output
+publish/
+
+# NuGet Packages
+*.nupkg
+**/packages/
